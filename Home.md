@@ -1,4 +1,4 @@
-## Application Front Allo Media![]
+## Application Front Allo Media!
 
 ### Aperçu
 
