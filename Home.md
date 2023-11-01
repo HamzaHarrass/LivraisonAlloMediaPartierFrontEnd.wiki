@@ -1,3 +1,6 @@
-##Allo Media Front App
-##OverView
-This project involves working on the same project, focusing on setting up the frontend using React and implementing various user authentication and Dockerization steps.
+## Application Front Allo Media![]
+
+### Aperçu
+
+ 
+*Ce projet implique de travailler sur le même projet en mettant l'accent sur la mise en place de l'interface utilisateur à l'aide de React et en mettant en œuvre diverses étapes d'authentification des utilisateurs et de dockerisation.*
